@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 100px;
+    width: 100%;
+    display: flex;
+    align-items: center ;
+    justify-content: space-between;
+    padding: 0px 40px;
+    
+}
+#nav-part1{
+    display: flex;
+    align-items: cente;
+    justify-content: center;
+    
+}
+
+#nav h3{
+    font-size: 16px;
+    border: 1.5px solid #000;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 50px;
+}
+
+#nav i{
+    font-size: 17px;
+    border: 1.5px solid #000;
+    font-weight: 500;
+    padding: 5px 8px;
+    border-radius: 50px;
+}
+
+#nav h1{
+    font-weight: 500;
+    font-size: 22px;
+    text-transform: uppercase;/*capital ka samll karva mate no option*/
+    
+}
+
+#nav button{
+    padding: 7px 12px;
+    border-radius: 50px;
+    border: 1.5px solid black;
+    font-size: 16px;
+    font-weight: 600;
+    
+}
+#btn2{
+    border: none;
+    color: white    ;
+    background-color: orangered;
+}
+
+#oa{
+    font-size: 115px;
+    text-transform: uppercase;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300%;
+    text-align: center;
+}
+
+#img1{
+    height: 300px;
+    width: 230px;
+    object-fit: cover; /*aa ek evi proprty che je img ne cover kre nani,moti,dabayel n ave*/
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)rotate(-30deg);
+    border-radius: 20px;
+}
+
+#img2{
+    height: 300px;
+    width: 230px;
+    object-fit: cover; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)rotate(-20deg);
+    border-radius: 20px;
+}
+
+#img3{
+    height: 300px;
+    width: 230px;
+    object-fit: cover; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%)rotate(-10deg);
+    border-radius: 20px;
+}
+
+#img4{
+    height: 300px;
+    width: 230px;
+    object-fit: cover; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+}
+
+#btm-left{
+    position: absolute;
+    bottom: 5%;
+    left: 3%;
+    font-size: 17px;
+}
+
+#srt-up{
+    position: absolute;
+    bottom: 5%;
+    right: 3%;
+    font-size: 17px;
+}
+#nav class1{ 
+    
+    font-size: 17px;
+    border: 1.5px solid #000;
+    font-weight: 500;
+    padding: 5px 8px;
+    border-radius: 50px;
+
+}

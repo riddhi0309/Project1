@@ -1,0 +1,24 @@
+{
+  "name": "staff-management",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "json": "^11.0.0",
+    "mongoose": "^9.13.7",
+    "nodemon": "^3.1.15",
+    "token": "^0.1.0",
+    "web": "^0.0.2"
+  }
+}
